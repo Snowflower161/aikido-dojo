@@ -1,0 +1,92 @@
+:root {
+  --dojo-dark: #18181b;
+  --dojo-red: #b91c1c;
+  --dojo-light: #f8f9fa;
+}
+
+body {
+  /* Tüm sayfalarda sabit ve hafif saydam arka plan görseli */
+  background: linear-gradient(rgba(248, 249, 250, 0.88), rgba(248, 249, 250, 0.92)),
+              url('/img/arkaplan.jpg') center/cover fixed no-repeat;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.navbar {
+  background-color: var(--dojo-dark) !important;
+  border-bottom: 3px solid var(--dojo-red);
+}
+
+/* Ana Sayfa Büyük Banner */
+.hero-section {
+  background: linear-gradient(rgba(24, 24, 27, 0.72), rgba(24, 24, 27, 0.82)),
+              url('/img/hero.jpg') center/cover no-repeat;
+  color: #ffffff;
+  padding: 6rem 0;
+}
+
+/* İç Sayfalar İçin Ortak Banner Yapısı */
+.page-banner {
+  color: #ffffff;
+  padding: 4rem 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.banner-hakkimizda {
+  background-image: linear-gradient(rgba(24, 24, 27, 0.72), rgba(24, 24, 27, 0.82)),
+                    url('/img/hakkimizda.jpg');
+}
+
+.banner-teknikler {
+  background-image: linear-gradient(rgba(24, 24, 27, 0.72), rgba(24, 24, 27, 0.82)),
+                    url('/img/teknikler.jpg');
+}
+
+.banner-dersler {
+  background-image: linear-gradient(rgba(24, 24, 27, 0.72), rgba(24, 24, 27, 0.82)),
+                    url('/img/dersler.jpg');
+}
+
+.banner-iletisim {
+  background-image: linear-gradient(rgba(24, 24, 27, 0.72), rgba(24, 24, 27, 0.82)),
+                    url('/img/iletisim.jpg');
+}
+
+.btn-dojo {
+  background-color: var(--dojo-red);
+  color: #fff;
+  border: none;
+}
+
+.btn-dojo:hover {
+  background-color: #991b1b;
+  color: #fff;
+}
+
+.badge-dojo {
+  background-color: var(--dojo-red);
+}
+
+.card {
+  border: none;
+  background-color: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+footer {
+  background-color: var(--dojo-dark);
+  color: #d4d4d8;
+}

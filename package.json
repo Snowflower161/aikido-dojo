@@ -1,0 +1,18 @@
+{
+  "name": "aikido-dojo-sitesi",
+  "version": "1.0.0",
+  "description": "HTML, CSS, JS, Node.js ve SQLite tabanlı Aikido web sitesi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.19.2",
+    "nodemailer": "^11.4.1",
+    "sqlite3": "^5.1.7"
+  },
+  "allowScripts": {
+    "sqlite3@5.1.7": true
+  }
+}

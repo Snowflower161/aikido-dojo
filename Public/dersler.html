@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aikido Dojo | Dersler &amp; Kayıt</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="/index.html">合気道 AIKIDO DOJO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/index.html">Ana Sayfa</a></li>
+          <li class="nav-item"><a class="nav-link" href="/hakkimizda.html">Hakkımızda</a></li>
+          <li class="nav-item"><a class="nav-link" href="/teknikler.html">Teknikler</a></li>
+          <li class="nav-item"><a class="nav-link active" href="/dersler.html">Dersler &amp; Kayıt</a></li>
+          <li class="nav-item"><a class="nav-link" href="/iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-banner banner-dersler text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Ders Programı &amp; Kayıt</h1>
+      <p class="lead mb-0">Haftalık antrenman saatleri ve ücretsiz deneme dersi</p>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <h2 class="fw-bold mb-4">Haftalık Antrenman Programı</h2>
+    <div class="table-responsive mb-5">
+      <table class="table table-bordered table-striped bg-white">
+        <thead class="table-dark">
+          <tr>
+            <th>Gün</th>
+            <th>Saat</th>
+            <th>Grup</th>
+            <th>İçerik</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Pazartesi</td><td>19:30 - 21:00</td><td>Yetişkin (Tüm Seviyeler)</td><td>Temel Taijutsu &amp; Ukemi</td></tr>
+          <tr><td>Çarşamba</td><td>19:30 - 21:00</td><td>Yetişkin (Tüm Seviyeler)</td><td>Kyu Sınav Teknikleri</td></tr>
+          <tr><td>Cuma</td><td>19:30 - 21:00</td><td>İleri Seviye</td><td>Jiyu Waza (Serbest Çalışma)</td></tr>
+          <tr><td>Cumartesi</td><td>10:00 - 11:30</td><td>Genel</td><td>Bokken &amp; Jo (Silahlı Çalışma)</td></tr>
+          <tr><td>Cumartesi</td><td>12:00 - 13:00</td><td>Çocuk Grubu (7-13 Yaş)</td><td>Denge, Koordinasyon &amp; Temel Aikido</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card p-4">
+      <h3 class="fw-bold mb-3">Ücretsiz Deneme Dersi Başvuru Formu</h3>
+      <div id="kayit-sonuc"></div>
+      <form id="kayit-formu">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="ad_soyad" class="form-label">Ad Soyad</label>
+            <input type="text" id="ad_soyad" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label for="email" class="form-label">E-posta</label>
+            <input type="email" id="email" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label for="telefon" class="form-label">Telefon</label>
+            <input type="tel" id="telefon" class="form-control" placeholder="05XX XXX XX XX" required>
+          </div>
+          <div class="col-md-6">
+            <label for="seviye" class="form-label">Deneyim Seviyesi</label>
+            <select id="seviye" class="form-select" required>
+              <option value="Yeni Başlayan">Yeni Başlayan</option>
+              <option value="Orta Seviye">Orta Seviye</option>
+              <option value="İleri Seviye">İleri Seviye</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-dojo mt-4 px-4">Kayıt Ol</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Aikido Dojo. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
