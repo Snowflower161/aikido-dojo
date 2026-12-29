@@ -26,8 +26,7 @@ async function duyurulariYukle() {
     alan.innerHTML = '<p class="text-danger">Duyurular yüklenemedi.</p>';
   }
 }
-
-// 2. Teknikler Sayfası: Teknikleri çek ve filtrele
+// 2. Teknikler Sayfası: Teknikleri çek
 async function teknikleriYukle(seviye = 'Tümü') {
   const alan = document.getElementById('teknik-listesi');
   if (!alan) return;
@@ -53,7 +52,7 @@ async function teknikleriYukle(seviye = 'Tümü') {
   }
 }
 
-// 3. Dersler Sayfası: Deneme dersi formunu gönder
+// 3. Dersler Sayfası: Deneme ders
 function kayitFormuBagla() {
   const form = document.getElementById('kayit-formu');
   if (!form) return;
@@ -84,7 +83,7 @@ function kayitFormuBagla() {
   });
 }
 
-// 4. İletişim Sayfası: Mesaj gönder ve son mesajları listele
+// 4. İletişim Sayfası: Mesaj gönder ve gör
 async function mesajlariYukle() {
   const alan = document.getElementById('mesaj-listesi');
   if (!alan) return;
