@@ -20,13 +20,13 @@ const transporter = nodemailer.createTransport({
   }
 });
 
-// SQLite veritabanı bağlantısı
+// SQLite veritabanı
 const db = new sqlite3.Database(path.join(__dirname, 'aikido.db'), (err) => {
   if (err) console.error('Veritabanı hatası:', err.message);
   else console.log('SQLite veritabanına bağlanıldı.');
 });
 
-// Tabloları oluştur ve başlangıç verilerini ekle
+// Tabloları oluştur 
 db.serialize(() => {
   db.run(`CREATE TABLE IF NOT EXISTS duyurular (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -60,7 +60,7 @@ db.serialize(() => {
     olusturma_tarihi DATETIME DEFAULT CURRENT_TIMESTAMP
   )`);
 
-  // Örnek duyurular
+  // duyurular
   db.get('SELECT COUNT(*) AS sayi FROM duyurular', (err, row) => {
     if (!err && row.sayi === 0) {
       const stmt = db.prepare('INSERT INTO duyurular (baslik, tarih, icerik) VALUES (?, ?, ?)');
@@ -71,7 +71,7 @@ db.serialize(() => {
     }
   });
 
-  // Örnek teknikler
+  // teknikler
   db.get('SELECT COUNT(*) AS sayi FROM teknikler', (err, row) => {
     if (!err && row.sayi === 0) {
       const stmt = db.prepare('INSERT INTO teknikler (ad, japonca, seviye, aciklama) VALUES (?, ?, ?, ?)');
@@ -86,7 +86,7 @@ db.serialize(() => {
   });
 });
 
-// --- API UÇ NOKTALARI ---
+// API UÇ NOKTALARI 
 
 // Duyuruları getir
 app.get('/api/duyurular', (req, res) => {
@@ -96,7 +96,7 @@ app.get('/api/duyurular', (req, res) => {
   });
 });
 
-// Teknikleri getir (isteğe bağlı seviye filtresi ile)
+// Teknikleri getir
 app.get('/api/teknikler', (req, res) => {
   const { seviye } = req.query;
   const sql = seviye && seviye !== 'Tümü'
@@ -110,7 +110,7 @@ app.get('/api/teknikler', (req, res) => {
   });
 });
 
-// Deneme dersi kaydı ekle + E-posta gönder
+// Deneme dersi kaydı ekle
 app.post('/api/kayit', (req, res) => {
   const { ad_soyad, email, telefon, seviye } = req.body;
   if (!ad_soyad || !email || !telefon || !seviye) {
@@ -134,7 +134,7 @@ app.post('/api/kayit', (req, res) => {
   );
 });
 
-// İletişim mesajı ekle + E-posta gönder
+// İletişim mesajı ekle  E-posta gönder
 app.post('/api/mesaj', (req, res) => {
   const { ad_soyad, email, mesaj } = req.body;
   if (!ad_soyad || !email || !mesaj) {
@@ -159,7 +159,7 @@ app.post('/api/mesaj', (req, res) => {
   );
 });
 
-// Son iletişim mesajlarını listele (ziyaretçi defteri olarak)
+// Son iletişim mesajları
 app.get('/api/mesajlar', (req, res) => {
   db.all('SELECT ad_soyad, mesaj, olusturma_tarihi FROM mesajlar ORDER BY id DESC LIMIT 5', [], (err, rows) => {
     if (err) return res.status(500).json({ hata: 'Mesajlar alınamadı.' });
