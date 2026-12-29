@@ -4,7 +4,7 @@ function escapeHtml(text) {
   return div.innerHTML;
 }
 
-// 1. Ana Sayfa: Duyuruları SQLite'tan çek
+// 1. Ana Sayfa Duyuruları SQLite'tan çek
 async function duyurulariYukle() {
   const alan = document.getElementById('duyuru-listesi');
   if (!alan) return;
@@ -26,7 +26,7 @@ async function duyurulariYukle() {
     alan.innerHTML = '<p class="text-danger">Duyurular yüklenemedi.</p>';
   }
 }
-// 2. Teknikler Sayfası: Teknikleri çek
+// 2. Teknikleri çek
 async function teknikleriYukle(seviye = 'Tümü') {
   const alan = document.getElementById('teknik-listesi');
   if (!alan) return;
@@ -52,7 +52,7 @@ async function teknikleriYukle(seviye = 'Tümü') {
   }
 }
 
-// 3. Dersler Sayfası: Deneme ders
+// Deneme ders
 function kayitFormuBagla() {
   const form = document.getElementById('kayit-formu');
   if (!form) return;
@@ -83,7 +83,7 @@ function kayitFormuBagla() {
   });
 }
 
-// 4. İletişim Sayfası: Mesaj gönder ve gör
+// 4. İletişim Mesaj gönder ve gör
 async function mesajlariYukle() {
   const alan = document.getElementById('mesaj-listesi');
   if (!alan) return;
